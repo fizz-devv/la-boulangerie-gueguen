@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #faf4e6;
+  --color-linen: #f2e8d3;
+  --color-butter: #e7d8bb;
+  --color-cocoa: #3a2116;
+  --color-roast: #5b3b2b;
+  --color-wheat: #b3742a;
+  --color-wheat-soft: #d9a760;
+  --color-bio: #3e5c43;
+  --color-bio-soft: #e6eee7;
+  --color-line: #e2d4bc;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #faf4e6;
+  color: #3a2116;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #faf4e6;
+  color: #3a2116;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Subtle paper grain hairline feel without heavy graphics */
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(58, 33, 22, 0.22) 0%,
+    rgba(179, 116, 42, 0.35) 50%,
+    rgba(58, 33, 22, 0.08) 100%
+  );
+}
