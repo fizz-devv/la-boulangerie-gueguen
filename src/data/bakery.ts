@@ -227,8 +227,8 @@ export const REVIEWS = [
 
 export const NAV_LINKS = [
   { href: "/", label: "Accueil" },
-  { href: "/fournil", label: "Pains & Fournil" },
-  { href: "/douceurs", label: "Viennoiseries & Pâtisseries" },
-  { href: "/traiteur", label: "Pause Midi & Traiteur" },
-  { href: "/boutique", label: "Boutique & Horaires" },
+  { href: "/fournil", label: "Pains" },
+  { href: "/douceurs", label: "Douceurs" },
+  { href: "/traiteur", label: "Midi & Traiteur" },
+  { href: "/boutique", label: "Boutique" },
 ];

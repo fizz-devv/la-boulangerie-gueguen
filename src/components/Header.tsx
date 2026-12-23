@@ -19,25 +19,25 @@ export function Header() {
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-5 sm:px-8">
         <Link
           href="/"
-          className="flex items-center gap-3.5 group"
+          className="flex items-center gap-3 group shrink-0"
           aria-label={`${BAKERY.name} — Retour à l'accueil`}
         >
           <img
             src="/images/logo-gueguen.jpg"
             alt="Logo La Boulangerie Guéguen"
-            className="h-12 w-12 rounded-full border border-line object-cover shadow-xs transition-transform duration-200 group-hover:scale-[1.03]"
+            className="h-11 w-11 shrink-0 rounded-full border border-line object-cover shadow-xs transition-transform duration-200 group-hover:scale-[1.03]"
           />
           <div className="leading-tight">
-            <span className="font-display block text-[1.45rem] font-semibold tracking-tight text-cocoa">
+            <span className="font-display block text-[1.3rem] xl:text-[1.42rem] font-semibold tracking-tight text-cocoa whitespace-nowrap">
               La Boulangerie Guéguen
             </span>
-            <span className="block text-[0.72rem] font-medium uppercase tracking-[0.16em] text-wheat">
+            <span className="block text-[0.68rem] font-medium uppercase tracking-[0.15em] text-wheat whitespace-nowrap">
               Maître artisan · Le Faou
             </span>
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Navigation principale">
+        <nav className="hidden items-center gap-4 xl:gap-6 lg:flex" aria-label="Navigation principale">
           {NAV_LINKS.map((link) => {
             const active =
               link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
@@ -45,7 +45,7 @@ export function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`relative py-1 text-[0.86rem] font-medium transition-colors whitespace-nowrap ${
+                className={`relative py-1 text-[0.83rem] font-medium transition-colors whitespace-nowrap ${
                   active ? "text-cocoa" : "text-roast hover:text-cocoa"
                 }`}
               >
@@ -58,7 +58,7 @@ export function Header() {
           })}
           <a
             href={BAKERY.phoneHref}
-            className="inline-flex items-center gap-2 rounded-full bg-cocoa px-4 py-2 text-[0.82rem] font-medium text-cream transition-colors hover:bg-roast whitespace-nowrap"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-cocoa px-3.5 py-2 text-[0.8rem] font-medium text-cream transition-colors hover:bg-roast whitespace-nowrap"
           >
             <Phone className="h-3.5 w-3.5 text-wheat-soft" />
             {BAKERY.phone}

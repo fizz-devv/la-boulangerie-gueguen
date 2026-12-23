@@ -31,7 +31,7 @@ export default function FournilPage() {
           </p>
         </div>
 
-        <div className="lg:col-span-6 grid grid-cols-2 gap-4">
+        <div className="lg:col-span-6 grid grid-cols-2 items-start gap-4">
           <div className="overflow-hidden rounded-3xl border border-line bg-linen">
             <img
               src="/images/pain-mie-alveolee.jpg"

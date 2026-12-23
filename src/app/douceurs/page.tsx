@@ -20,7 +20,7 @@ export default function DouceursPage() {
     <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 lg:py-16 space-y-16">
       {/* Bloc 1 — Viennoiseries & brioches */}
       <section className="grid gap-10 lg:grid-cols-12 lg:items-center">
-        <div className="lg:col-span-5 order-2 lg:order-1 grid grid-cols-2 gap-4">
+        <div className="lg:col-span-5 order-2 lg:order-1 grid grid-cols-2 items-start gap-4">
           <div className="overflow-hidden rounded-3xl border border-line bg-linen">
             <img
               src="/images/croissants-dores.jpg"
